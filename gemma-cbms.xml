@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href=""?>
 <plugins>
-  <pyqgis_plugin name="GEMMA (CBMS Beta)" version="1.0.12-cbms-r2013">
-    <version>1.0.12-cbms-r2013</version>
+  <pyqgis_plugin name="GEMMA (CBMS Beta)" version="1.0.12-cbms-r2015">
+    <version>1.0.12-cbms-r2015</version>
     <description>GIS Extension for Map Management and Analysis (CBMS Beta Channel)</description>
     <about>This plugin is developed by the Geospatial Management Division to provide a comprehenive set of tools that could be used for map management and analyses for different sorts of activities. (CBMS Beta Channel)</about>
-    <changelog>1.0.12-cbms-r2013 (PR #405: Update to CBMS MV tool based on TOT notes):
-- update release</changelog>
+    <changelog>1.0.12-cbms-r2015 (PR #408: Push ni Neil):
+- Push ni Neil</changelog>
     <author>Geospatial Management Division</author>
     <author_name>Geospatial Management Division</author_name>
     <qgis_minimum_version>3.0</qgis_minimum_version>
     <homepage>https://github.com/GMD-Repository/gemma-plugin/tree/cbms_main</homepage>
-    <download_url>https://github.com/GMD-Repository/gemma-plugin-closed-preview/releases/download/cbms-r2013/gemma-cbmsbeta-r2013.zip</download_url>
+    <download_url>https://github.com/GMD-Repository/gemma-plugin-closed-preview/releases/download/cbms-r2015/gemma-cbmsbeta-r2015.zip</download_url>
     <icon>https://raw.githubusercontent.com/GMD-Repository/gemma-plugin/cbms_main/icons/icon.png</icon>
     <file_name>gemma-cbmsbeta.zip</file_name>
-    <upload_date>2026-12-05</upload_date>
-    <update_date>2026-12-05</update_date>
+    <upload_date>2026-12-07</upload_date>
+    <update_date>2026-12-07</update_date>
     <experimental>True</experimental>
     <deprecated>False</deprecated>
     <tracker>https://github.com/GMD-Repository/gemma-plugin/issues</tracker>
