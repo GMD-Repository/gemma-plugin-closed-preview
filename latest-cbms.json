@@ -1,10 +1,10 @@
 {
-  "version": "1.0.12-cbms-r2015",
-  "revision": "r2015",
-  "tag": "cbms-r2015",
-  "releaseDate": "2026-12-07",
+  "version": "1.0.12-cbms-r2017",
+  "revision": "r2017",
+  "tag": "cbms-r2017",
+  "releaseDate": "2026-12-08",
   "repositoryUrl": "https://raw.githubusercontent.com/GMD-Repository/gemma-plugin-closed-preview/main/gemma-cbms.xml",
-  "downloadUrl": "https://github.com/GMD-Repository/gemma-plugin-closed-preview/releases/download/cbms-r2015/gemma-cbmsbeta-r2015.zip",
-  "releaseUrl": "https://github.com/GMD-Repository/gemma-plugin-closed-preview/releases/tag/cbms-r2015",
+  "downloadUrl": "https://github.com/GMD-Repository/gemma-plugin-closed-preview/releases/download/cbms-r2017/gemma-cbmsbeta-r2017.zip",
+  "releaseUrl": "https://github.com/GMD-Repository/gemma-plugin-closed-preview/releases/tag/cbms-r2017",
   "branch": "cbms_main"
 }
